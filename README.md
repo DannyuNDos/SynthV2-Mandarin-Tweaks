@@ -10,7 +10,7 @@ Copy the attached JavaScript file to the `scripts` folder, as accessible by exec
 ### Execution
 In the SynthV Studio, select the notes that has Mandarin lyrics, then press the button in `Mandarin Tweaks` sub-panel in the scripts panel. If this doesn't appear in the script panel, execute `Scripts > Rescan` in the menu bar, and try again.
 
-Then the glides will be separated from the diphthongs and the triphthongs.
+Then the glides will be separated from diphthongs and triphthongs.
 ## Caveats
 You need SynthV Studio 2 with the version of at least 2.3.0 to use this script.
 
